@@ -30,10 +30,15 @@ using Python.
 1. Register User
 2. View Stored Hashes
 3. Exit
+
 Enter choice: 1
+
 Enter username: aswini
+
 Enter password: aswini.123456789
+
 Password Strength: Medium
+
 User stored securely (hashed + salted)
 
 ## Conclusion
